@@ -1,0 +1,2 @@
+{"type":"call","ts":1797336006,"task":"approve-pipeline","model":"opus","model_id":"claude-opus-5"}
+{"type":"call","ts":1797337578,"task":"heal-build","model":"opus","model_id":"claude-opus-5"}
